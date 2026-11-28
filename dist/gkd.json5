@@ -1,7 +1,7 @@
 {
   "id": 10001,
   "name": "ljf 的 GKD 订阅",
-  "version": 16,
+  "version": 17,
   "author": "ljf97",
   "updateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/version.json5",
@@ -9471,6 +9471,22 @@
               "snapshotUrls": "https://i.gkd.li/i/25181413"
             }
           ]
+        },
+        {
+          "key": 18,
+          "name": "功能类-自动进入[快速验证]",
+          "desc": "一般查看 购物车/订单 时会弹验证, 点击1次[快速验证]",
+          "rules": [
+            {
+              "fastQuery": true,
+              "actionMaximum": 1,
+              "resetMatch": "match",
+              "activityIds": ".bundle.jdrhsdk.JDRiskHandleActivity",
+              "matches": "[text=\"快速验证\"][clickable=true]",
+              "snapshotUrls": "https://i.gkd.li/i/35494504",
+              "exampleUrls": "https://e.gkd.li/a8907154-923b-4957-918f-2323e2fa767a"
+            }
+          ]
         }
       ]
     },
@@ -13350,13 +13366,24 @@
         {
           "key": 6,
           "name": "功能类-自动点击[查看原图]",
+          "activityIds": [
+            "com.idlefish.flutterbridge.flutterboost.boost.FishFlutterBoostTransparencyActivity",
+            "com.idlefish.flutterbridge.flutterboost.boost.FishFlutterBoostActivity",
+            ".photo.DetailPhotoGalleryActivity"
+          ],
           "rules": [
             {
-              "activityIds": [
-                "com.idlefish.flutterbridge.flutterboost.boost.FishFlutterBoostTransparencyActivity",
-                "com.idlefish.flutterbridge.flutterboost.boost.FishFlutterBoostActivity"
-              ],
-              "matches": "[desc=\"查看原图\"][visibleToUser=true]",
+              "key": 0,
+              "name": "直接",
+              "matches": "@[vid=\"origin_image_btn\"][clickable=true] > TextView[vid=\"origin_image_text\"][text!=null][visibleToUser=true]",
+              "snapshotUrls": "https://i.gkd.li/i/35469352",
+              "exampleUrls": "https://e.gkd.li/0da230d0-77ed-45a1-b366-c193ef7f8c3c"
+            },
+            {
+              "key": 1,
+              "name": "反射法",
+              "actionCdKey": 0,
+              "matches": "@[desc=\"查看原图\"][clickable=true] <2 View[childCount>4] <<(8-n) FrameLayout + [vid=\"fish_layer_container_id\"]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/15463399",
                 "https://i.gkd.li/i/27207770"
