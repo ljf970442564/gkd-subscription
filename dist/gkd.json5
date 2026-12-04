@@ -1,7 +1,7 @@
 {
   "id": 10001,
   "name": "ljf 的 GKD 订阅",
-  "version": 20,
+  "version": 21,
   "author": "ljf97",
   "updateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/version.json5",
@@ -143,13 +143,14 @@
         },
         {
           "key": 2,
-          "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount=5][parent.desc=\"virtualNode\"] >4 [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\"][visibleToUser=true]",
+          "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(4,5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
           "snapshotUrls": [
             "https://i.gkd.li/i/32141142",
             "https://i.gkd.li/i/32436976",
             "https://i.gkd.li/i/32437199",
             "https://i.gkd.li/i/35126957",
-            "https://i.gkd.li/i/33348748"
+            "https://i.gkd.li/i/33348748",
+            "https://i.gkd.li/i/35778200"
           ]
         }
       ],
@@ -8011,7 +8012,8 @@
                 "https://i.gkd.li/i/13669682",
                 "https://i.gkd.li/i/14740312",
                 "https://i.gkd.li/i/14325749",
-                "https://i.gkd.li/i/18009276"
+                "https://i.gkd.li/i/18009276",
+                "https://i.gkd.li/i/35779723"
               ],
               "exampleUrls": "https://e.gkd.li/c3980f6b-5459-45fe-b317-5bdc561319dc"
             }
