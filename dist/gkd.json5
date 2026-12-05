@@ -1,7 +1,7 @@
 {
   "id": 10001,
   "name": "ljf 的 GKD 订阅",
-  "version": 21,
+  "version": 22,
   "author": "ljf97",
   "updateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/ljf97/gkd-subscription/main/dist/version.json5",
@@ -124,7 +124,7 @@
         {
           "key": 1,
           "anyMatches": [
-            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
+            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
             "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
           ],
           "snapshotUrls": [
@@ -135,6 +135,7 @@
             "https://i.gkd.li/i/20883248",
             "https://i.gkd.li/i/23549504",
             "https://i.gkd.li/i/30968922",
+            "https://i.gkd.li/i/35850701",
             "https://i.gkd.li/i/34136348",
             "https://i.gkd.li/i/34367435",
             "https://i.gkd.li/i/35538338",
@@ -1617,6 +1618,14 @@
         },
         {
           "id": "com.bambulab.creator",
+          "enable": false
+        },
+        {
+          "id": "com.feeyo.vz.pro.cdm",
+          "enable": false
+        },
+        {
+          "id": "com.tencent.androidqqmail",
           "enable": false
         },
         {
@@ -7927,7 +7936,8 @@
                 ".main.MainActivity",
                 ".profile.ui.UserProfileActivity",
                 ".detail.ui.DetailActivity",
-                ".setting.serverpush.ui.PushSettingManagerActivity"
+                ".setting.serverpush.ui.PushSettingManagerActivity",
+                ".search.activity.SearchResultActivity"
               ],
               "matches": [
                 "TextView[text$=\"提醒\" || text$=\"通知\"][text.length>5][visibleToUser=true]",
@@ -7941,7 +7951,8 @@
                 "https://i.gkd.li/i/29402255",
                 "https://i.gkd.li/i/18419574",
                 "https://i.gkd.li/i/18417891",
-                "https://i.gkd.li/i/29828761"
+                "https://i.gkd.li/i/29828761",
+                "https://i.gkd.li/i/35824583"
               ]
             }
           ]
